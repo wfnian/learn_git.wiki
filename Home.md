@@ -21,5 +21,5 @@ ___
 ___
 这是毕业季，各自怀揣各自的打算，梦想一个比一个大，好朋友说："等我回国了一块开公司"，嗯好，开公司，打算挺好，我也有这打算，后来才知道啊，他不仅是小胖子，他这个大骗子啊~哦对，一次很无意的机会，我预测了你的趋向：<img src="https://github.com/wfnian/learn_git/blob/master/Vesper/sundry/1.png?raw=true" align=center />只能说我相信这个结果吧，至于输入数据从哪里来的，还望你见谅，诶，人的欲望啊，就像一开始我也只是想知道你的名字而已。
 ___
-絮絮叨叨，讲了这么多支离破碎，可笑荒唐，没有逻辑又有点惋惜的事件，很感谢你一直读下来，大概所有的都是这些了吧 [。](https://github.com/wfnian/learn_git/blob/master/Vesper/reason.md)
+絮絮叨叨，讲了这么多支离破碎，可笑荒唐，没有逻辑又有点惋惜的事件，很感谢你一直读下来，大概所有的都是这些了吧 [ 。 ](https://github.com/wfnian/learn_git/blob/master/Vesper/reason.md)
 ___
