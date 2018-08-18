@@ -23,3 +23,6 @@ ___
 ___
 絮絮叨叨，讲了这么多支离破碎，可笑荒唐，没有逻辑又有点惋惜的事件，很感谢你一直读下来，大概所有的都是这些了吧 [ 。 ](https://github.com/wfnian/learn_git/blob/master/Vesper/reason.md)
 ___
+备注：
+- <font size="2">我知道部分人不喜欢好友列表里面有陌生人，删除了也挺好的。</font><br />
+- <font size="2">你不刷知乎的对吧哈哈。</front>
